@@ -13,3 +13,10 @@ vitest.config.cjs.timestamp-*.mjs
 vitest.config.ts.timestamp-*.mjs
 vitest.config.mts.timestamp-*.mjs
 vitest.config.cts.timestamp-*.mjs
+
+# GuideSoft Secret Safety
+.env.*
+*.pem
+*.key
+!.env.example
+!.env.production.example

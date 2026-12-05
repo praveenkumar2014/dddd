@@ -1,0 +1,29 @@
+# Frontend Deployment Guide — praveenkumar2014/dddd
+
+## Frontend Stack
+- **Frameworks**: React, Tailwind CSS, Vite
+- **Package Manager**: `npm`
+- **Dev Server**: `npm run dev` (Port `5173`)
+- **Production Build**: `npm run build`
+
+## Public Environment Variables
+- `VITE_BASE`
+- `VITE_SUPABASE_ANON_KEY`
+- `VITE_SUPABASE_URL`
+
+## Platform Guides
+### Vercel
+- Framework preset: Vite
+- Build command: `npm run build`
+- Output directory: `dist`
+
+### Cloudflare Pages
+- Build command: `npm run build`
+- Output directory: `dist`
+
+### Netlify
+- Build command: `npm run build`
+- Publish directory: `dist`
+
+### Docker / Self-Hosted VPS (Coolify / Nginx)
+- Build with `Dockerfile` and terminate TLS at reverse proxy (Caddy/Traefik/Nginx) with custom domain DNS A/CNAME records.
